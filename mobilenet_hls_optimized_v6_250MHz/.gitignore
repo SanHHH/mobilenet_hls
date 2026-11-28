@@ -1,0 +1,44 @@
+# build output
+tb
+*.o
+
+# generated data (recreate with python/export_weights.py)
+*.bin
+
+# Vitis HLS project folder created by script.tcl
+mobilenet_hls/
+
+# downloaded checkpoint files (too big; README says where to get them)
+python/*.ckpt*
+python/*.tgz
+python/*.tflite
+python/*.pb
+python/*.pbtxt
+python/*.meta
+python/*_info.txt
+
+# test photos and Mac system files
+python/*.jpg
+python/*.jpeg
+python/*.png
+.DS_Store
+mobilenet_hls_250/
+vivado_prj_250/
+overlay_250/
+board_pkg*/
+board_pkg*.tgz
+*.backup.jou
+*.backup.log
+hs_err_pid*.log
+script_250.tcl
+run_250_status.txt
+vivado_started.txt
+overlay/
+*.log
+*.jou
+vitis_status.txt
+vivado_status.txt
+vivado_prj_*_kr260/
+overlay_*_kr260/
+build_kr260_*.tcl
+kr260_status.txt
